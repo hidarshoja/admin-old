@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type=number] {
+    -moz-appearance: textfield;
+  }
+  .custom-calendar {
+    font-size: 8px; /* تنظیم اندازه فونت */
+    width: 300px !important; /* تنظیم عرض */
+
+  }
+  
+  .custom-calendar .Calendar__header {
+    font-size: 10px; /* تنظیم اندازه فونت هدر */
+  }
+  
+  .custom-calendar .Calendar__day {
+    font-size: 8px; /* تنظیم اندازه فونت روزها */
+  }
+  
+  .custom-calendar .Calendar__weekDays {
+    font-size: 8px; /* تنظیم اندازه فونت روزهای هفته */
+  }
+
+  /* اسکرول بار صفحه مغایرت ها */
+/* فایل styles.css یا یک فایل CSS مشابه */
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 10px;
+    border: 2px solid #f1f1f1;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+}
